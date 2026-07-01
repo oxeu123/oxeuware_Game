@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://c5bx81m2vhf7r"]
+
+[ext_resource type="Script" uid="uid://ccpwic6au5oxp" path="res://tital_screen.gd" id="1_236xx"]
+[ext_resource type="Texture2D" uid="uid://bv5shkggc0ajy" path="res://img/too much lsd 1.jpg" id="2_abce2"]
+
+[node name="titalScreen" type="Node2D" unique_id=715124146]
+script = ExtResource("1_236xx")
+
+[node name="Backround" type="TextureRect" parent="." unique_id=1555969628]
+offset_top = 1.0
+offset_right = 1152.0
+offset_bottom = 647.0
+texture = ExtResource("2_abce2")
+expand_mode = 1
+
+[node name="title" type="RichTextLabel" parent="." unique_id=1215410002]
+clip_contents = false
+offset_left = 57.0
+offset_top = 24.0
+offset_right = 1138.0
+offset_bottom = 377.0
+theme_override_colors/default_color = Color(0.16862746, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.09409239, 0.03557753, 0.49213427, 1)
+theme_override_constants/outline_size = 40
+theme_override_font_sizes/normal_font_size = 80
+text = "oxeu's supper dupper extra cool ultahard gamey game"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=926060134]
+offset_left = 652.0
+offset_top = 296.0
+offset_right = 771.0
+offset_bottom = 564.0
+accessibility_region = true
+
+[node name="start" type="Button" parent="VBoxContainer" unique_id=1721857448]
+layout_mode = 2
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 25
+text = "Stuart"
+icon_alignment = 1
+
+[node name="setings" type="Button" parent="VBoxContainer" unique_id=783060010]
+layout_mode = 2
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 25
+text = "Salttings "
+icon_alignment = 1
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1505926404]
+layout_mode = 2
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 25
+text = "Leave :("
+
+[connection signal="pressed" from="VBoxContainer/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/setings" to="." method="_on_setings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
