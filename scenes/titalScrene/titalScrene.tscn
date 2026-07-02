@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://c5bx81m2vhf7r"]
 
-[ext_resource type="Script" uid="uid://ccpwic6au5oxp" path="res://tital_screen.gd" id="1_236xx"]
-[ext_resource type="Texture2D" uid="uid://bv5shkggc0ajy" path="res://img/too much lsd 1.jpg" id="2_abce2"]
+[ext_resource type="Script" uid="uid://ccpwic6au5oxp" path="res://scenes/titalScrene/tital_screen.gd" id="1_viam8"]
+[ext_resource type="Texture2D" uid="uid://bv5shkggc0ajy" path="res://img/too much lsd 1.jpg" id="2_tanh2"]
 
 [node name="titalScreen" type="Node2D" unique_id=715124146]
-script = ExtResource("1_236xx")
+script = ExtResource("1_viam8")
 
 [node name="Backround" type="TextureRect" parent="." unique_id=1555969628]
 offset_top = 1.0
 offset_right = 1152.0
 offset_bottom = 647.0
-texture = ExtResource("2_abce2")
+texture = ExtResource("2_tanh2")
 expand_mode = 1
 
 [node name="title" type="RichTextLabel" parent="." unique_id=1215410002]
